@@ -181,12 +181,6 @@ Consolida todos los conocimientos con una aplicación completa
 5. **Practica regularmente** con los ejercicios
 6. **Completa todos los proyectos** para construir tu portfolio
 
-<div style="text-align: center; margin: 2rem 0;">
-  <a href="/curso-ruby-rails/modulo-01-02-fundamentos/" class="btn btn-primary btn-lg">
-    🚀 Comenzar el Curso
-  </a>
-</div>
-
 ---
 
 <div class="footer-note">
