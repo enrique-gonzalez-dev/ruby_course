@@ -1,4 +1,19 @@
-# Módulo 9-10: Programación Orientada a Objetos (Avanzada)
+---
+layout: modulo
+title: "Módulo 9-10: Programación Orientada a Objetos (Avanzada)"
+description: "Herencia, polimorfismo y patrones de diseño"
+duration: "2 semanas"
+level: "Intermedio-Avanzado"
+progress: 62
+previous_module:
+  title: "Módulo 7-8: POO Básica"
+  url: "/curso-ruby-rails/modulo-07-08-poo-basica/"
+next_module:
+  title: "Módulo 11-12: Rails"
+  url: "/curso-ruby-rails/modulo-11-12-rails/"
+---
+
+# 🚀 Módulo 9-10: Programación Orientada a Objetos (Avanzada)
 
 ## Duración: Semanas 9 y 10
 

@@ -1,4 +1,19 @@
-# Módulo 7-8: Programación Orientada a Objetos (Básica)
+---
+layout: modulo
+title: "Módulo 7-8: Programación Orientada a Objetos (Básica)"
+description: "Fundamentos de POO en Ruby"
+duration: "2 semanas"
+level: "Intermedio"
+progress: 50
+previous_module:
+  title: "Módulo 5-6: Métodos"
+  url: "/curso-ruby-rails/modulo-05-06-metodos/"
+next_module:
+  title: "Módulo 9-10: POO Avanzada"
+  url: "/curso-ruby-rails/modulo-09-10-poo-avanzada/"
+---
+
+# 🏗️ Módulo 7-8: Programación Orientada a Objetos (Básica)
 
 ## Duración: Semanas 7 y 8
 

@@ -4,7 +4,23 @@ title: "Curso Completo de Ruby on Rails"
 ---
 
 <div class="hero-section">
-  <h1>🚀 Curso Completo de Ruby on Rails</h1>
+  <h1>[� Ir al Módulo 11-12](./curso-ruby-rails/modulo-11-12-rails/)
+
+---
+
+## 🎯 Certificación y Proyecto Final
+
+Una vez completados todos los módulos, trabajarás en un **proyecto final integrador** que demuestre todas las habilidades adquiridas durante el curso.
+
+### Proyecto Final: Sistema de Gestión Completo
+- Aplicación Rails completa
+- Autenticación y autorización
+- Base de datos con relaciones complejas
+- API REST
+- Interfaz de usuario moderna
+- Deploy en producción
+
+---eto de Ruby on Rails</h1>
   <p class="lead">Domina Ruby on Rails desde cero hasta aplicaciones profesionales</p>
   <p class="subtitle">8 módulos • 16 semanas • Enfoque práctico para soporte de aplicaciones</p>
 </div>
@@ -75,7 +91,7 @@ Este curso está diseñado específicamente para profesionales que necesitan **d
 - Encapsulación y abstracción
 - **Proyecto**: Sistema de Gestión Escolar
 
-[👉 Ir al Módulo 7-8](./curso-ruby-rails/modulo-07-08-poo/)
+[👉 Ir al Módulo 7-8](./curso-ruby-rails/modulo-07-08-poo-basica/)
 
 ---
 
@@ -86,7 +102,7 @@ Este curso está diseñado específicamente para profesionales que necesitan **d
 - Gemas y bundler
 - **Proyecto**: Analizador de Logs
 
-[👉 Ir al Módulo 9-10](./curso-ruby-rails/modulo-09-10-ruby-avanzado/)
+[👉 Ir al Módulo 9-10](./curso-ruby-rails/modulo-09-10-poo-avanzada/)
 
 ---
 
@@ -97,22 +113,11 @@ Este curso está diseñado específicamente para profesionales que necesitan **d
 - Base de datos con Active Record
 - **Proyecto**: Blog Personal
 
-[👉 Ir al Módulo 11-12](./curso-ruby-rails/modulo-11-12-rails-intro/)
+[👉 Ir al Módulo 11-12](./curso-ruby-rails/modulo-11-12-rails/)
 
 ---
 
-### 🔧 **Módulos 13-14: Rails para Soporte** (Semanas 17-18)
-**Objetivo**: Herramientas específicas para dar soporte a aplicaciones Rails
-- Debugging y troubleshooting
-- Logs y monitoreo
-- Console y tareas rake
-- **Proyecto**: Dashboard de Soporte
-
-[👉 Ir al Módulo 13-14](./curso-ruby-rails/modulo-13-14-rails-soporte/)
-
----
-
-### 🚀 **Módulos 15-16: Despliegue y Producción** (Semanas 19-20)
+###  **Módulos 15-16: Despliegue y Producción** (Semanas 19-20)
 **Objetivo**: Gestionar aplicaciones Rails en producción
 - Configuración de servidores
 - Deployment y CI/CD

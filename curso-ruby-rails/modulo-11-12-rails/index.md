@@ -1,4 +1,19 @@
-# Módulo 11-12: Introducción a Ruby on Rails
+---
+layout: modulo
+title: "Módulo 11-12: Introducción a Ruby on Rails"
+description: "Desarrollo web con el framework Rails"
+duration: "2 semanas"
+level: "Avanzado"
+progress: 75
+previous_module:
+  title: "Módulo 9-10: POO Avanzada"
+  url: "/curso-ruby-rails/modulo-09-10-poo-avanzada/"
+next_module:
+  title: "Proyecto Final"
+  url: "/curso-ruby-rails/proyecto-final/"
+---
+
+# 🛤️ Módulo 11-12: Introducción a Ruby on Rails
 
 ## Duración: Semanas 11 y 12
 

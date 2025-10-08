@@ -20,11 +20,9 @@ El sitio está disponible en: **https://enrique-gonzalez-dev.github.io/ruby_cour
     ├── modulo-01-02-fundamentos/
     ├── modulo-03-04-estructuras-control/
     ├── modulo-05-06-metodos/
-    ├── modulo-07-08-poo/
-    ├── modulo-09-10-ruby-avanzado/
-    ├── modulo-11-12-rails-intro/
-    ├── modulo-13-14-rails-soporte/
-    └── modulo-15-16-produccion/
+    ├── modulo-07-08-poo-basica/
+    ├── modulo-09-10-poo-avanzada/
+    └── modulo-11-12-rails/
 ```
 
 ## 🚀 Cómo Desplegar
