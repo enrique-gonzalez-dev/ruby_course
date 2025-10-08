@@ -10,7 +10,7 @@ previous_module:
   url: "/curso-ruby-rails/modulo-13-14-rails-intermedio/"
 next_module:
   title: "Proyecto Final"
-  url: "/curso-ruby-rails/proyecto-final/"
+  url: "/curso-ruby-rails/modulo-8-proyecto-final/"
 ---
 
 # 🚀 Módulo 15-16: Rails Avanzado

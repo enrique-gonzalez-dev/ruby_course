@@ -5,6 +5,7 @@ permalink: /modulos/
 ---
 
 # 📚 Módulos del Curso Ruby on Rails
+## 8 módulos • 16 semanas • Enfoque práctico para soporte de aplicaciones
 
 ## Estructura Completa del Curso
 
@@ -12,139 +13,139 @@ Este curso está diseñado para llevarte desde cero hasta convertirte en un prof
 
 ### 🎯 Fases de Aprendizaje
 
-#### **FASE 1: Fundamentos de Ruby** (Semanas 1-10)
-Establece las bases sólidas de programación con Ruby
+#### **FASE 1: Fundamentos de Programación** (Semanas 1-4)
+Establece las bases sólidas de programación y orientación a objetos
 
-#### **FASE 2: Ruby Orientado a Objetos** (Semanas 11-14)
-Domina la programación orientada a objetos y técnicas avanzadas
+#### **FASE 2: Ruby y Web Fundamentals** (Semanas 5-8)
+Domina Ruby específico y conceptos web esenciales
 
-#### **FASE 3: Rails Framework** (Semanas 15-18)
+#### **FASE 3: Rails Framework** (Semanas 9-14)
 Aprende a crear y mantener aplicaciones web con Rails
 
-#### **FASE 4: Producción y Soporte** (Semanas 19-20)
-Especialízate en el soporte y mantenimiento de aplicaciones Rails
+#### **FASE 4: Proyecto Final** (Semanas 15-16)
+Consolida todos los conocimientos con una aplicación completa
 
 ---
 
 ## 📖 Detalle de Módulos
 
-### Módulo 1-2: Fundamentos de Programación
-**Duración**: 4 semanas  
+### Módulo 1: Fundamentos de Programación
+**Duración**: 2 semanas (Semanas 1-2)  
 **Nivel**: Principiante  
-**Objetivo**: Establecer bases sólidas en programación
+**Objetivo**: Comprender la lógica de programación y desarrollar pensamiento computacional
 
 **Contenido**:
-- Variables y tipos de datos
-- Operadores aritméticos y lógicos
-- Entrada y salida de datos
-- Interpolación de strings
+- Variables (variables) y tipos de datos (data types)
+- Operadores (operators) aritméticos y lógicos
+- Estructuras de control básicas (basic control structures)
+- Algoritmos (algorithms) y resolución de problemas
 
-**Proyecto**: Calculadora Personal
+**Proyecto**: Calculadora Inteligente
 
 ---
 
-### Módulo 3-4: Estructuras de Control
-**Duración**: 4 semanas  
+### Módulo 2: Programación Orientada a Objetos
+**Duración**: 2 semanas (Semanas 3-4)  
 **Nivel**: Principiante-Intermedio  
-**Objetivo**: Dominar el flujo de control
+**Objetivo**: Entender cómo se estructura código reutilizable y escalable
 
 **Contenido**:
-- Condicionales (if/else, case/when)
-- Bucles (while, times, each)
-- Arrays y colecciones
-- Control de flujo (break, next)
+- Classes (clases) y Objects (objetos)
+- Attributes (atributos) y Methods (métodos)
+- Encapsulation (encapsulación) y Inheritance (herencia)
+- Polymorphism (polimorfismo) y Abstraction (abstracción)
 
-**Proyecto**: Juego de Adivinanza
+**Proyecto**: Sistema de Biblioteca
 
 ---
 
-### Módulo 5-6: Funciones y Métodos
-**Duración**: 2 semanas  
+### Módulo 3: Ruby Específico
+**Duración**: 2 semanas (Semanas 5-6)  
 **Nivel**: Intermedio  
-**Objetivo**: Crear código reutilizable
+**Objetivo**: Dominar la sintaxis y las convenciones de Ruby
 
 **Contenido**:
-- Definición de métodos
-- Parámetros y argumentos
-- Valores de retorno
-- Scope y visibilidad
+- Ruby syntax (sintaxis) y best practices (mejores prácticas)
+- Blocks, Procs y Lambdas
+- Modules (módulos) y Mixins
+- Ruby gems y ecosystem (ecosistema)
 
-**Proyecto**: Sistema de Inventario
+**Proyecto**: Herramienta de Análisis de Código
 
 ---
 
-### Módulo 7-8: Programación Orientada a Objetos
-**Duración**: 2 semanas  
+### Módulo 4: Fundamentos Web
+**Duración**: 2 semanas (Semanas 7-8)  
 **Nivel**: Intermedio  
-**Objetivo**: Diseñar con POO
+**Objetivo**: Entender cómo funcionan las aplicaciones web
 
 **Contenido**:
-- Clases y objetos
-- Atributos y métodos
-- Herencia
-- Polimorfismo
+- HTTP Protocol y Request/Response cycle
+- HTML, CSS básico y JavaScript fundamentals
+- Client-Server architecture (arquitectura cliente-servidor)
+- REST API concepts y JSON
 
-**Proyecto**: Sistema de Gestión Escolar
+**Proyecto**: API Simple con Sinatra
 
 ---
 
-### Módulo 9-10: Ruby Avanzado
-**Duración**: 2 semanas  
-**Nivel**: Intermedio-Avanzado  
-**Objetivo**: Técnicas avanzadas
-
-**Contenido**:
-- Manejo de archivos
-- Excepciones
-- Metaprogramación
-- Gemas y Bundler
-
-**Proyecto**: Analizador de Logs
-
----
-
-### Módulo 11-12: Introducción a Rails
-**Duración**: 2 semanas  
+### Módulo 5: Rails Fundamentos
+**Duración**: 2 semanas (Semanas 9-10)  
 **Nivel**: Intermedio  
-**Objetivo**: Crear aplicaciones web
+**Objetivo**: Construir aplicaciones web completas con Rails
 
 **Contenido**:
-- Arquitectura MVC
-- Modelos con Active Record
-- Vistas y helpers
-- Controladores y rutas
+- MVC Pattern (patrón MVC) en Rails
+- Routing (rutas) y Controllers (controladores)
+- Models (modelos) y ActiveRecord ORM
+- Views (vistas) y Templates (plantillas)
 
 **Proyecto**: Blog Personal
 
 ---
 
-### Módulo 13-14: Rails para Soporte
-**Duración**: 2 semanas  
-**Nivel**: Avanzado  
-**Objetivo**: Dar soporte profesional
+### Módulo 6: Rails Intermedio
+**Duración**: 2 semanas (Semanas 11-12)  
+**Nivel**: Intermedio-Avanzado  
+**Objetivo**: Hacer aplicaciones más robustas
 
 **Contenido**:
-- Debugging y troubleshooting
-- Rails console
-- Logs y monitoreo
-- Tareas rake
+- Database relationships (relaciones de base de datos)
+- Validations (validaciones) y Error handling
+- Authentication (autenticación) y Authorization (autorización)
+- Forms (formularios) avanzados y File uploads
 
-**Proyecto**: Dashboard de Soporte
+**Proyecto**: Sistema de Gestión de Tareas
 
 ---
 
-### Módulo 15-16: Despliegue y Producción
-**Duración**: 2 semanas  
+### Módulo 7: Rails Avanzado
+**Duración**: 2 semanas (Semanas 13-14)  
 **Nivel**: Avanzado  
-**Objetivo**: Gestionar producción
+**Objetivo**: Preparar para entornos reales y producción
 
 **Contenido**:
-- Configuración de servidores
-- Deployment
-- CI/CD
-- Monitoring
+- Testing (pruebas) con RSpec
+- Performance optimization y Caching
+- Security (seguridad) best practices
+- Deployment (despliegue) y Production environment
 
-**Proyecto**: Aplicación en Producción
+**Proyecto**: Dashboard de Monitoreo
+
+---
+
+### Módulo 8: Proyecto Final
+**Duración**: 2 semanas (Semanas 15-16)  
+**Nivel**: Avanzado  
+**Objetivo**: Consolidar todos los conocimientos
+
+**Contenido**:
+- Planning (planificación) y Architecture design
+- Full-stack application development
+- Code review y Refactoring
+- Documentation y Maintenance
+
+**Proyecto**: Aplicación Completa para Portfolio
 
 ---
 
@@ -162,9 +163,12 @@ Especialízate en el soporte y mantenimiento de aplicaciones Rails
 - **Participación**: 10% de la nota
 
 ### ⏰ Cronograma Recomendado
+- **Duración total**: 16 semanas (4 meses)
+- **Dedicación semanal**: 6-8 horas
 - **Lunes-Miércoles**: Teoría y ejercicios
 - **Jueves-Viernes**: Trabajo en proyectos
 - **Fin de semana**: Repaso y consolidación
+- **Cada 2 semanas**: Completar un módulo
 
 ---
 
@@ -172,12 +176,19 @@ Especialízate en el soporte y mantenimiento de aplicaciones Rails
 
 1. **Revisa los prerrequisitos** del curso
 2. **Configura tu entorno** de desarrollo
-3. **Comienza con el Módulo 1** - Fundamentos
-4. **Sigue el cronograma** recomendado
+3. **Comienza con el Módulo 1** - Fundamentos de Programación
+4. **Sigue el cronograma** recomendado de 16 semanas
 5. **Practica regularmente** con los ejercicios
+6. **Completa todos los proyectos** para construir tu portfolio
 
 <div style="text-align: center; margin: 2rem 0;">
   <a href="/curso-ruby-rails/modulo-01-02-fundamentos/" class="btn btn-primary btn-lg">
     🚀 Comenzar el Curso
   </a>
+</div>
+
+---
+
+<div class="footer-note">
+💡 **Tip**: Este curso está diseñado para completarse en 16 semanas dedicando 6-8 horas semanales.
 </div>
