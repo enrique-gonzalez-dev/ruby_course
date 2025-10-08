@@ -7,10 +7,10 @@ level: "Principiante-Intermedio"
 progress: 25
 previous_module:
   title: "Módulo 1-2: Fundamentos"
-  url: "/ror-course/curso-ruby-rails/modulo-01-02-fundamentos/"
+  url: "/ruby_course/curso-ruby-rails/modulo-01-02-fundamentos/"
 next_module:
   title: "Módulo 5-6: Métodos"
-  url: "/ror-course/curso-ruby-rails/modulo-05-06-metodos/"
+  url: "/ruby_course/curso-ruby-rails/modulo-05-06-metodos/"
 ---
 
 # 🔄 Módulo 3-4: Estructuras de Control

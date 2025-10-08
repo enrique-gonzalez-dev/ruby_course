@@ -180,10 +180,10 @@ end
 4. **Contribuye a proyectos open source** - Es la mejor forma de aprender y ganar experiencia
 
 <div style="text-align: center; margin: 2rem 0;">
-  <a href="/ror-course/" class="btn btn-primary">
+  <a href="/ruby_course/" class="btn btn-primary">
     ← Volver al Inicio
   </a>
-  <a href="/ror-course/modulos/" class="btn btn-secondary">
+  <a href="/ruby_course/modulos/" class="btn btn-secondary">
     Ver Módulos del Curso
   </a>
 </div>

@@ -7,7 +7,7 @@ level: "Principiante"
 progress: 12
 next_module:
   title: "Módulo 3-4: Estructuras de Control"
-  url: "/ror-course/curso-ruby-rails/modulo-03-04-estructuras-control/"
+  url: "/ruby_course/curso-ruby-rails/modulo-03-04-estructuras-control/"
 ---
 
 # 📖 Módulo 1-2: Fundamentos de Programación

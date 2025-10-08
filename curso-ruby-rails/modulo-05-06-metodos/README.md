@@ -7,10 +7,10 @@ level: "Intermedio"
 progress: 37
 previous_module:
   title: "Módulo 3-4: Estructuras de Control"
-  url: "/ror-course/curso-ruby-rails/modulo-03-04-estructuras-control/"
+  url: "/ruby_course/curso-ruby-rails/modulo-03-04-estructuras-control/"
 next_module:
   title: "Módulo 7-8: POO"
-  url: "/ror-course/curso-ruby-rails/modulo-07-08-poo/"
+  url: "/ruby_course/curso-ruby-rails/modulo-07-08-poo/"
 ---
 
 # ⚙️ Módulo 5-6: Funciones y Métodos

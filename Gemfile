@@ -1,23 +1,7 @@
 source "https://rubygems.org"
 
-# Jekyll version
-gem "jekyll", "~> 4.3.0"
-
-# GitHub Pages compatible gems
+# GitHub Pages gem - incluye Jekyll y plugins compatibles
 gem "github-pages", group: :jekyll_plugins
-
-# Theme
-gem "minima", "~> 2.5"
-
-# Jekyll plugins
-group :jekyll_plugins do
-  gem "jekyll-feed", "~> 0.12"
-  gem "jekyll-sitemap"
-  gem "jekyll-seo-tag"
-  gem "jekyll-paginate"
-  gem "jekyll-gist"
-  gem "jekyll-github-metadata"
-end
 
 # Windows and JRuby does not include zoneinfo files, so bundle the tzinfo-data gem
 # and associated library.

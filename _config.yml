@@ -5,15 +5,11 @@ author: "Enrique González"
 email: "enrique@example.com"
 
 # Configuración de GitHub Pages
-remote_theme: minima
-plugins:
-  - jekyll-feed
-  - jekyll-sitemap
-  - jekyll-seo-tag
+theme: minima
 
 # Configuración del sitio
-baseurl: "/ror-course"
-url: "https://enriquegonzalez.github.io"
+baseurl: "/ruby_course"
+url: "https://enrique-gonzalez-dev.github.io"
 
 # Configuración de navegación
 header_pages:
@@ -24,36 +20,13 @@ header_pages:
 # Configuración de Markdown
 markdown: kramdown
 highlighter: rouge
-kramdown:
-  input: GFM
-  syntax_highlighter: rouge
-
-# Configuración de colecciones
-collections:
-  modulos:
-    output: true
-    permalink: /:collection/:name/
-
-# Configuración de defaults
-defaults:
-  - scope:
-      path: ""
-      type: "posts"
-    values:
-      layout: "post"
-  - scope:
-      path: ""
-      type: "modulos"
-    values:
-      layout: "modulo"
 
 # Configuración adicional
 timezone: Europe/Madrid
 lang: es
 
 # Social links
-github_username: enriquegonzalez
-linkedin_username: enrique-gonzalez
+github_username: enrique-gonzalez-dev
 
 # Configuración de tema
 show_excerpts: true
