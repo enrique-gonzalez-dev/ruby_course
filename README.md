@@ -4,7 +4,7 @@ Este repositorio contiene el código fuente del sitio web del **Curso Completo d
 
 ## 🌐 Ver el Sitio Web
 
-El sitio está disponible en: **https://enriquegonzalez.github.io/ror-course**
+El sitio está disponible en: **https://enrique-gonzalez-dev.github.io/ruby_course/**
 
 ## 📁 Estructura del Sitio
 
@@ -63,7 +63,7 @@ En tu repositorio de GitHub:
 Edita `_config.yml` para personalizar:
 - `title`: Título del sitio
 - `description`: Descripción del curso
-- `baseurl`: Tu nombre de repositorio (ej: "/ror-course")
+- `baseurl`: Tu nombre de repositorio (ej: "/ruby-course")
 - `url`: Tu URL de GitHub Pages
 
 ```yaml
@@ -99,7 +99,7 @@ title: "Nombre del Módulo"
 progress: 25
 next_module:
   title: "Siguiente Módulo"
-  url: "/ror-course/ruta-del-siguiente/"
+  url: "/ruby_course/ruta-del-siguiente/"
 ---
 
 # Contenido del módulo
@@ -158,8 +158,8 @@ Este proyecto está bajo la Licencia MIT. Ver `LICENSE` para más detalles.
 ## 🆘 Soporte
 
 - 📧 Email: tu-email@ejemplo.com
-- 🐛 Issues: [GitHub Issues](https://github.com/tu-usuario/ror-course/issues)
-- 💬 Discussions: [GitHub Discussions](https://github.com/tu-usuario/ror-course/discussions)
+- 🐛 Issues: [GitHub Issues](https://github.com/tu-usuario/ruby_course/issues)
+- 💬 Discussions: [GitHub Discussions](https://github.com/tu-usuario/ruby_course/discussions)
 
 ---
 
