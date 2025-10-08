@@ -9,8 +9,8 @@ previous_module:
   title: "Módulo 9-10: POO Avanzada"
   url: "/curso-ruby-rails/modulo-09-10-poo-avanzada/"
 next_module:
-  title: "Proyecto Final"
-  url: "/curso-ruby-rails/proyecto-final/"
+  title: "Módulo 13-14: Rails Intermedio"
+  url: "/curso-ruby-rails/modulo-13-14-rails-intermedio/"
 ---
 
 # 🛤️ Módulo 11-12: Introducción a Ruby on Rails
