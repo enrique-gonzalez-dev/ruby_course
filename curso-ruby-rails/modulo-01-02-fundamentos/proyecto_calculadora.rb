@@ -52,15 +52,15 @@ puts "#{first_number} al cuadrado = #{power}"
 puts "\n--- PARTE 3: Calculadora de Compras ---"
 
 # Información de productos
-product1_name = "Camiseta"
+product1_name = "T-Shirt"
 product1_price = 19.99
 product1_quantity = 2
 
-product2_name = "Pantalones"
+product2_name = "Pants"
 product2_price = 45.50
 product2_quantity = 1
 
-product3_name = "Zapatos"
+product3_name = "Shoes"
 product3_price = 89.99
 product3_quantity = 1
 

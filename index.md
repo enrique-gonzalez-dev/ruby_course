@@ -136,8 +136,8 @@ Tendrás las habilidades para:
 
 Este curso está en constante evolución. Si encuentras algún error o tienes sugerencias:
 
-1. Abre un [issue](https://github.com/enriquegonzalez/ruby_course/issues)
-2. Envía un [pull request](https://github.com/enriquegonzalez/ruby_course/pulls)
+1. Abre un [issue](https://github.com/enrique-gonzalez-dev/ruby_course/issues)
+2. Envía un [pull request](https://github.com/enrique-gonzalez-dev/ruby_course/pulls)
 3. Contacta directamente
 
 ---

@@ -24,132 +24,132 @@ La POO es un paradigma de programación que organiza el código en "objetos" - e
 ### 2. Definir una Clase Básica
 
 ```ruby
-class Persona
-  def initialize(nombre, edad)
-    @nombre = nombre  # Variable de instancia
-    @edad = edad
+class Person
+  def initialize(name, age)
+    @name = name  # Variable de instancia
+    @age = age
   end
   
-  def saludar
-    "Hola, soy #{@nombre} y tengo #{@edad} años"
+  def greet
+    "Hola, soy #{@name} y tengo #{@age} años"
   end
   
-  def cumplir_anos
-    @edad += 1
-    "¡Feliz cumpleaños! Ahora tengo #{@edad} años"
+  def have_birthday
+    @age += 1
+    "¡Feliz cumpleaños! Ahora tengo #{@age} años"
   end
 end
 
 # Crear objetos (instancias)
-persona1 = Persona.new("Ana", 25)
-persona2 = Persona.new("Luis", 30)
+person1 = Person.new("Ana", 25)
+person2 = Person.new("Luis", 30)
 
-puts persona1.saludar
-puts persona2.cumplir_anos
+puts person1.greet
+puts person2.have_birthday
 ```
 
 ### 3. Atributos: attr_reader, attr_writer, attr_accessor
 
 ```ruby
-class Producto
+class Product
   # Solo lectura
-  attr_reader :id, :nombre
+  attr_reader :id, :name
   
   # Solo escritura
-  attr_writer :precio
+  attr_writer :price
   
   # Lectura y escritura
-  attr_accessor :categoria, :stock
+  attr_accessor :category, :stock
   
-  def initialize(id, nombre, precio)
+  def initialize(id, name, price)
     @id = id
-    @nombre = nombre
-    @precio = precio
-    @categoria = "Sin categoría"
+    @name = name
+    @price = price
+    @category = "Sin categoría"
     @stock = 0
   end
   
-  def precio
-    @precio
+  def price
+    @price
   end
   
-  def precio_con_iva
-    @precio * 1.21
+  def price_with_tax
+    @price * 1.21
   end
 end
 
-producto = Producto.new(1, "Laptop", 999.99)
-puts producto.nombre        # Solo lectura
-producto.categoria = "Tecnología"  # Lectura y escritura
-producto.precio = 899.99    # Solo escritura
+product = Product.new(1, "Laptop", 999.99)
+puts product.name        # Solo lectura
+product.category = "Tecnología"  # Lectura y escritura
+product.price = 899.99    # Solo escritura
 ```
 
 ### 4. Métodos de Clase vs Métodos de Instancia
 
 ```ruby
-class Contador
-  @@total_contadores = 0  # Variable de clase
+class Counter
+  @@total_counters = 0  # Variable de clase
   
-  def initialize(valor_inicial = 0)
-    @valor = valor_inicial
-    @@total_contadores += 1
+  def initialize(initial_value = 0)
+    @value = initial_value
+    @@total_counters += 1
   end
   
   # Método de instancia
-  def incrementar
-    @valor += 1
+  def increment
+    @value += 1
   end
   
-  def valor
-    @valor
+  def value
+    @value
   end
   
   # Método de clase
-  def self.total_contadores
-    @@total_contadores
+  def self.total_counters
+    @@total_counters
   end
   
   def self.reset_global
-    @@total_contadores = 0
+    @@total_counters = 0
   end
 end
 
-contador1 = Contador.new(5)
-contador2 = Contador.new(10)
+counter1 = Counter.new(5)
+counter2 = Counter.new(10)
 
-puts contador1.valor              # 5
-puts Contador.total_contadores    # 2
+puts counter1.value              # 5
+puts Counter.total_counters    # 2
 ```
 
 ### 5. Encapsulación y Métodos Privados
 
 ```ruby
-class CuentaBancaria
-  attr_reader :numero_cuenta, :titular
+class BankAccount
+  attr_reader :account_number, :holder
   
-  def initialize(numero_cuenta, titular, saldo_inicial = 0)
-    @numero_cuenta = numero_cuenta
-    @titular = titular
-    @saldo = saldo_inicial
+  def initialize(account_number, holder, initial_balance = 0)
+    @account_number = account_number
+    @holder = holder
+    @balance = initial_balance
   end
   
-  def consultar_saldo
-    @saldo
+  def check_balance
+    @balance
   end
   
-  def depositar(cantidad)
-    if cantidad > 0
-      @saldo += cantidad
-      "Depósito exitoso. Nuevo saldo: #{@saldo}"
+  def deposit(amount)
+    if amount > 0
+      @balance += amount
+      "Depósito exitoso. Nuevo saldo: #{@balance}"
     else
       "La cantidad debe ser positiva"
     end
   end
   
-  def retirar(cantidad)
-    if cantidad > 0 && cantidad <= @saldo
-      @saldo -= cantidad
-      "Retiro exitoso. Nuevo saldo: #{@saldo}"
+  def withdraw(amount)
+    if amount > 0 && amount <= @balance
+      @balance -= amount
+      "Retiro exitoso. Nuevo saldo: #{@balance}"
     else
       "Fondos insuficientes o cantidad inválida"
     end
@@ -157,8 +157,8 @@ class CuentaBancaria
   
   private
   
-  def validar_cantidad(cantidad)
-    cantidad > 0
+  def validate_amount(amount)
+    amount > 0
   end
 end
 ```
@@ -166,77 +166,77 @@ end
 ### 6. Constantes en Clases
 
 ```ruby
-class Calculadora
+class Calculator
   PI = 3.14159
   E = 2.71828
   
-  def self.area_circulo(radio)
-    PI * radio ** 2
+  def self.circle_area(radius)
+    PI * radius ** 2
   end
   
-  def self.circunferencia(radio)
-    2 * PI * radio
+  def self.circumference(radius)
+    2 * PI * radius
   end
 end
 
-puts Calculadora::PI
-puts Calculadora.area_circulo(5)
+puts Calculator::PI
+puts Calculator.circle_area(5)
 ```
 
 ### 7. Ejemplo Completo: Sistema de Biblioteca
 
 ```ruby
-class Libro
-  attr_reader :isbn, :titulo, :autor
-  attr_accessor :disponible
+class Book
+  attr_reader :isbn, :title, :author
+  attr_accessor :available
   
-  def initialize(isbn, titulo, autor)
+  def initialize(isbn, title, author)
     @isbn = isbn
-    @titulo = titulo
-    @autor = autor
-    @disponible = true
+    @title = title
+    @author = author
+    @available = true
   end
   
   def to_s
-    "#{@titulo} por #{@autor} (ISBN: #{@isbn})"
+    "#{@title} por #{@author} (ISBN: #{@isbn})"
   end
   
-  def prestar
-    if @disponible
-      @disponible = false
+  def lend
+    if @available
+      @available = false
       "Libro prestado exitosamente"
     else
       "El libro no está disponible"
     end
   end
   
-  def devolver
-    @disponible = true
+  def return_book
+    @available = true
     "Libro devuelto exitosamente"
   end
 end
 
-class Biblioteca
-  def initialize(nombre)
-    @nombre = nombre
-    @libros = []
+class Library
+  def initialize(name)
+    @name = name
+    @books = []
   end
   
-  def agregar_libro(libro)
-    @libros << libro
+  def add_book(book)
+    @books << book
     "Libro agregado a la biblioteca"
   end
   
-  def buscar_por_titulo(titulo)
-    @libros.select { |libro| libro.titulo.downcase.include?(titulo.downcase) }
+  def search_by_title(title)
+    @books.select { |book| book.title.downcase.include?(title.downcase) }
   end
   
-  def libros_disponibles
-    @libros.select { |libro| libro.disponible }
+  def available_books
+    @books.select { |book| book.available }
   end
   
-  def total_libros
-    @libros.length
+  def total_books
+    @books.length
   end
 end
 ```

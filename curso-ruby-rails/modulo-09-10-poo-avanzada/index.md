@@ -16,44 +16,44 @@
 La herencia permite crear nuevas clases basadas en clases existentes:
 
 ```ruby
-class Vehiculo
-  attr_accessor :marca, :modelo, :año
+class Vehicle
+  attr_accessor :brand, :model, :year
   
-  def initialize(marca, modelo, año)
-    @marca = marca
-    @modelo = modelo
-    @año = año
+  def initialize(brand, model, year)
+    @brand = brand
+    @model = model
+    @year = year
   end
   
-  def arrancar
-    "El #{@marca} #{@modelo} está arrancando..."
+  def start
+    "El #{@brand} #{@model} está arrancando..."
   end
   
-  def detener
+  def stop
     "El vehículo se ha detenido."
   end
 end
 
-class Coche < Vehiculo
-  attr_accessor :numero_puertas
+class Car < Vehicle
+  attr_accessor :door_count
   
-  def initialize(marca, modelo, año, numero_puertas)
-    super(marca, modelo, año)  # Llamar al constructor padre
-    @numero_puertas = numero_puertas
+  def initialize(brand, model, year, door_count)
+    super(brand, model, year)  # Llamar al constructor padre
+    @door_count = door_count
   end
   
-  def arrancar
+  def start
     "#{super} ¡Vroom vroom!"  # Extender el método padre
   end
 end
 
-class Motocicleta < Vehiculo
-  def arrancar
-    "La motocicleta #{@marca} rugió al arrancar"
+class Motorcycle < Vehicle
+  def start
+    "La motocicleta #{@brand} rugió al arrancar"
   end
   
-  def hacer_caballito
-    "¡Caballito en la #{@marca}!"
+  def wheelie
+    "¡Caballito en la #{@brand}!"
   end
 end
 ```
@@ -63,37 +63,37 @@ end
 Los módulos permiten compartir código entre clases:
 
 ```ruby
-module Conducible
-  def acelerar
+module Drivable
+  def accelerate
     "Acelerando..."
   end
   
-  def frenar
+  def brake
     "Frenando..."
   end
 end
 
-module Electrico
-  def cargar_bateria
+module Electric
+  def charge_battery
     "Cargando batería eléctrica..."
   end
   
-  def nivel_bateria
-    @bateria ||= 100
+  def battery_level
+    @battery ||= 100
   end
 end
 
-class CocheElectrico < Vehiculo
-  include Conducible
-  include Electrico
+class ElectricCar < Vehicle
+  include Drivable
+  include Electric
   
-  def initialize(marca, modelo, año)
-    super(marca, modelo, año)
-    @bateria = 100
+  def initialize(brand, model, year)
+    super(brand, model, year)
+    @battery = 100
   end
   
-  def arrancar
-    if nivel_bateria > 10
+  def start
+    if battery_level > 10
       "Arrancando silenciosamente..."
     else
       "Batería baja, necesita carga"
@@ -108,74 +108,74 @@ Diferentes objetos responden al mismo mensaje de manera diferente:
 
 ```ruby
 class Animal
-  def hacer_sonido
+  def make_sound
     "Algún sonido"
   end
 end
 
-class Perro < Animal
-  def hacer_sonido
+class Dog < Animal
+  def make_sound
     "¡Guau guau!"
   end
 end
 
-class Gato < Animal
-  def hacer_sonido
+class Cat < Animal
+  def make_sound
     "¡Miau!"
   end
 end
 
-class Vaca < Animal
-  def hacer_sonido
+class Cow < Animal
+  def make_sound
     "¡Muuu!"
   end
 end
 
 # Polimorfismo en acción
-animales = [Perro.new, Gato.new, Vaca.new]
-animales.each { |animal| puts animal.hacer_sonido }
+animals = [Dog.new, Cat.new, Cow.new]
+animals.each { |animal| puts animal.make_sound }
 ```
 
 ### 4. Patrones de Diseño Básicos
 
 #### Singleton
 ```ruby
-class ConfiguracionApp
-  @@instancia = nil
+class AppConfiguration
+  @@instance = nil
   
   private_class_method :new
   
-  def self.instancia
-    @@instancia ||= new
+  def self.instance
+    @@instance ||= new
   end
   
   def initialize
-    @configuraciones = {}
+    @settings = {}
   end
   
-  def establecer(clave, valor)
-    @configuraciones[clave] = valor
+  def set(key, value)
+    @settings[key] = value
   end
   
-  def obtener(clave)
-    @configuraciones[clave]
+  def get(key)
+    @settings[key]
   end
 end
 ```
 
 #### Factory
 ```ruby
-class FabricaVehiculos
-  def self.crear_vehiculo(tipo, marca, modelo, año)
-    case tipo.downcase
-    when 'coche'
-      Coche.new(marca, modelo, año, 4)
-    when 'motocicleta'
-      Motocicleta.new(marca, modelo, año)
-    when 'electrico'
-      CocheElectrico.new(marca, modelo, año)
+class VehicleFactory
+  def self.create_vehicle(type, brand, model, year)
+    case type.downcase
+    when 'car'
+      Car.new(brand, model, year, 4)
+    when 'motorcycle'
+      Motorcycle.new(brand, model, year)
+    when 'electric'
+      ElectricCar.new(brand, model, year)
     else
-      raise "Tipo de vehículo no reconocido: #{tipo}"
+      raise "Tipo de vehículo no reconocido: #{type}"
     end
   end
 end

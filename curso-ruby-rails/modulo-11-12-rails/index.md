@@ -62,13 +62,13 @@ mi_app/
 Representa los datos y la lógica de negocio:
 
 ```ruby
-# app/models/producto.rb
-class Producto < ApplicationRecord
-  validates :nombre, presence: true
-  validates :precio, presence: true, numericality: { greater_than: 0 }
+# app/models/product.rb
+class Product < ApplicationRecord
+  validates :name, presence: true
+  validates :price, presence: true, numericality: { greater_than: 0 }
   
-  def precio_con_iva
-    precio * 1.21
+  def price_with_tax
+    price * 1.21
   end
 end
 ```
@@ -77,14 +77,14 @@ end
 Presenta la información al usuario:
 
 ```erb
-<!-- app/views/productos/index.html.erb -->
+<!-- app/views/products/index.html.erb -->
 <h1>Lista de Productos</h1>
 
-<% @productos.each do |producto| %>
+<% @products.each do |product| %>
   <div class="producto">
-    <h3><%= producto.nombre %></h3>
-    <p>Precio: €<%= producto.precio %></p>
-    <p>Con IVA: €<%= producto.precio_con_iva %></p>
+    <h3><%= product.name %></h3>
+    <p>Precio: €<%= product.price %></p>
+    <p>Con IVA: €<%= product.price_with_tax %></p>
   </div>
 <% end %>
 ```
@@ -93,25 +93,25 @@ Presenta la información al usuario:
 Maneja las peticiones y coordina modelo y vista:
 
 ```ruby
-# app/controllers/productos_controller.rb
-class ProductosController < ApplicationController
+# app/controllers/products_controller.rb
+class ProductsController < ApplicationController
   def index
-    @productos = Producto.all
+    @products = Product.all
   end
   
   def show
-    @producto = Producto.find(params[:id])
+    @product = Product.find(params[:id])
   end
   
   def new
-    @producto = Producto.new
+    @product = Product.new
   end
   
   def create
-    @producto = Producto.new(producto_params)
+    @product = Product.new(product_params)
     
-    if @producto.save
-      redirect_to @producto, notice: 'Producto creado exitosamente.'
+    if @product.save
+      redirect_to @product, notice: 'Producto creado exitosamente.'
     else
       render :new
     end
@@ -119,8 +119,8 @@ class ProductosController < ApplicationController
   
   private
   
-  def producto_params
-    params.require(:producto).permit(:nombre, :precio, :descripcion)
+  def product_params
+    params.require(:product).permit(:name, :price, :description)
   end
 end
 ```
@@ -133,15 +133,15 @@ Rails.application.routes.draw do
   root 'home#index'
   
   # Rutas RESTful completas
-  resources :productos
+  resources :products
   
   # Rutas personalizadas
   get 'acerca', to: 'pages#about'
   post 'contacto', to: 'pages#contact'
   
   # Rutas anidadas
-  resources :categorias do
-    resources :productos, only: [:index, :show]
+  resources :categories do
+    resources :products, only: [:index, :show]
   end
 end
 ```
@@ -152,13 +152,13 @@ ActiveRecord es el ORM (Object-Relational Mapping) de Rails:
 
 ```ruby
 # Migraciones
-class CreateProductos < ActiveRecord::Migration[7.0]
+class CreateProducts < ActiveRecord::Migration[7.0]
   def change
-    create_table :productos do |t|
-      t.string :nombre, null: false
-      t.decimal :precio, precision: 8, scale: 2
-      t.text :descripcion
-      t.references :categoria, foreign_key: true
+    create_table :products do |t|
+      t.string :name, null: false
+      t.decimal :price, precision: 8, scale: 2
+      t.text :description
+      t.references :category, foreign_key: true
       
       t.timestamps
     end
@@ -166,16 +166,16 @@ class CreateProductos < ActiveRecord::Migration[7.0]
 end
 
 # Modelo con relaciones
-class Producto < ApplicationRecord
-  belongs_to :categoria
-  has_many :items_pedido
-  has_many :pedidos, through: :items_pedido
+class Product < ApplicationRecord
+  belongs_to :category
+  has_many :order_items
+  has_many :orders, through: :order_items
   
-  validates :nombre, presence: true, length: { minimum: 3 }
-  validates :precio, presence: true, numericality: { greater_than: 0 }
+  validates :name, presence: true, length: { minimum: 3 }
+  validates :price, presence: true, numericality: { greater_than: 0 }
   
-  scope :caros, -> { where('precio > ?', 100) }
-  scope :por_categoria, ->(cat) { where(categoria: cat) }
+  scope :expensive, -> { where('price > ?', 100) }
+  scope :by_category, ->(cat) { where(category: cat) }
 end
 ```
 
@@ -183,13 +183,13 @@ end
 
 ```bash
 # Generar controlador
-rails generate controller Productos index show new create
+rails generate controller Products index show new create
 
 # Generar modelo
-rails generate model Producto nombre:string precio:decimal
+rails generate model Product name:string price:decimal
 
 # Generar scaffold (completo)
-rails generate scaffold Producto nombre:string precio:decimal descripcion:text
+rails generate scaffold Product name:string price:decimal description:text
 
 # Ejecutar migraciones
 rails db:migrate
@@ -207,13 +207,13 @@ rails routes
 ### 8. Formularios en Rails
 
 ```erb
-<!-- app/views/productos/_form.html.erb -->
-<%= form_with model: @producto, local: true do |form| %>
-  <% if @producto.errors.any? %>
+<!-- app/views/products/_form.html.erb -->
+<%= form_with model: @product, local: true do |form| %>
+  <% if @product.errors.any? %>
     <div id="error_explanation">
-      <h2><%= pluralize(@producto.errors.count, "error") %> impidieron guardar:</h2>
+      <h2><%= pluralize(@product.errors.count, "error") %> impidieron guardar:</h2>
       <ul>
-        <% @producto.errors.full_messages.each do |message| %>
+        <% @product.errors.full_messages.each do |message| %>
           <li><%= message %></li>
         <% end %>
       </ul>
@@ -221,18 +221,18 @@ rails routes
   <% end %>
 
   <div class="field">
-    <%= form.label :nombre %>
-    <%= form.text_field :nombre %>
+    <%= form.label :name %>
+    <%= form.text_field :name %>
   </div>
 
   <div class="field">
-    <%= form.label :precio %>
-    <%= form.number_field :precio, step: :any %>
+    <%= form.label :price %>
+    <%= form.number_field :price, step: :any %>
   </div>
 
   <div class="field">
-    <%= form.label :descripcion %>
-    <%= form.text_area :descripcion %>
+    <%= form.label :description %>
+    <%= form.text_area :description %>
   </div>
 
   <div class="actions">
@@ -246,18 +246,18 @@ rails routes
 ```ruby
 # app/helpers/application_helper.rb
 module ApplicationHelper
-  def formatear_precio(precio)
-    number_to_currency(precio, unit: "€", separator: ",", delimiter: ".")
+  def format_price(price)
+    number_to_currency(price, unit: "€", separator: ",", delimiter: ".")
   end
   
-  def fecha_bonita(fecha)
-    fecha.strftime("%d de %B de %Y")
+  def pretty_date(date)
+    date.strftime("%d de %B de %Y")
   end
   
-  def estado_producto(producto)
-    if producto.stock > 10
+  def product_status(product)
+    if product.stock > 10
       content_tag :span, "En stock", class: "badge badge-success"
-    elsif producto.stock > 0
+    elsif product.stock > 0
       content_tag :span, "Poco stock", class: "badge badge-warning"
     else
       content_tag :span, "Agotado", class: "badge badge-danger"
@@ -269,25 +269,25 @@ end
 ### 10. Testing Básico
 
 ```ruby
-# test/models/producto_test.rb
+# test/models/product_test.rb
 require 'test_helper'
 
-class ProductoTest < ActiveSupport::TestCase
+class ProductTest < ActiveSupport::TestCase
   test "debe tener nombre" do
-    producto = Producto.new(precio: 10.0)
-    assert_not producto.valid?
-    assert_includes producto.errors[:nombre], "can't be blank"
+    product = Product.new(price: 10.0)
+    assert_not product.valid?
+    assert_includes product.errors[:name], "can't be blank"
   end
   
   test "precio debe ser positivo" do
-    producto = Producto.new(nombre: "Test", precio: -5)
-    assert_not producto.valid?
-    assert_includes producto.errors[:precio], "must be greater than 0"
+    product = Product.new(name: "Test", price: -5)
+    assert_not product.valid?
+    assert_includes product.errors[:price], "must be greater than 0"
   end
   
   test "calcular precio con IVA" do
-    producto = Producto.new(nombre: "Test", precio: 100)
-    assert_equal 121.0, producto.precio_con_iva
+    product = Product.new(name: "Test", price: 100)
+    assert_equal 121.0, product.price_with_tax
   end
 end
 ```

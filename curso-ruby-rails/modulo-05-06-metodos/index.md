@@ -7,10 +7,10 @@ level: "Intermedio"
 progress: 37
 previous_module:
   title: "Módulo 3-4: Estructuras de Control"
-  url: "/ruby_course/curso-ruby-rails/modulo-03-04-estructuras-control/"
+  url: "/curso-ruby-rails/modulo-03-04-estructuras-control/"
 next_module:
   title: "Módulo 7-8: POO"
-  url: "/ruby_course/curso-ruby-rails/modulo-07-08-poo/"
+  url: "/curso-ruby-rails/modulo-07-08-poo/"
 ---
 
 # ⚙️ Módulo 5-6: Funciones y Métodos
@@ -38,124 +38,124 @@ Los métodos son bloques de código reutilizable que realizan una tarea específ
 
 ```ruby
 # Método sin parámetros
-def saludar
+def greet
   puts "¡Hola!"
 end
 
 # Llamar al método
-saludar  # Output: ¡Hola!
+greet  # Output: ¡Hola!
 
 # Método con parámetros
-def saludar_persona(nombre)
-  puts "¡Hola #{nombre}!"
+def greet_person(name)
+  puts "¡Hola #{name}!"
 end
 
-saludar_persona("Ana")  # Output: ¡Hola Ana!
+greet_person("Ana")  # Output: ¡Hola Ana!
 ```
 
 ### 3. Métodos con Valores de Retorno
 
 ```ruby
 # Ruby devuelve automáticamente la última expresión
-def sumar(a, b)
+def add(a, b)
   a + b
 end
 
-resultado = sumar(5, 3)
-puts resultado  # Output: 8
+result = add(5, 3)
+puts result  # Output: 8
 
 # Return explícito
-def es_par(numero)
-  return true if numero % 2 == 0
+def is_even(number)
+  return true if number % 2 == 0
   false
 end
 
-puts es_par(4)  # Output: true
-puts es_par(5)  # Output: false
+puts is_even(4)  # Output: true
+puts is_even(5)  # Output: false
 ```
 
 ### 4. Parámetros y Argumentos
 
 #### Parámetros Obligatorios
 ```ruby
-def presentar(nombre, edad)
-  "Me llamo #{nombre} y tengo #{edad} años"
+def introduce(name, age)
+  "Me llamo #{name} y tengo #{age} años"
 end
 
-puts presentar("Luis", 25)
+puts introduce("Luis", 25)
 ```
 
 #### Parámetros Opcionales (con valores por defecto)
 ```ruby
-def saludar(nombre, saludo = "Hola")
-  "#{saludo}, #{nombre}!"
+def greet(name, greeting = "Hola")
+  "#{greeting}, #{name}!"
 end
 
-puts saludar("María")                    # "Hola, María!"
-puts saludar("María", "Buenos días")     # "Buenos días, María!"
+puts greet("María")                    # "Hola, María!"
+puts greet("María", "Buenos días")     # "Buenos días, María!"
 ```
 
 #### Parámetros con Nombre (keyword arguments)
 ```ruby
-def crear_usuario(nombre:, edad:, ciudad: "No especificada")
-  "Usuario: #{nombre}, #{edad} años, vive en #{ciudad}"
+def create_user(name:, age:, city: "No especificada")
+  "Usuario: #{name}, #{age} años, vive en #{city}"
 end
 
-puts crear_usuario(nombre: "Ana", edad: 30)
-puts crear_usuario(nombre: "Luis", edad: 25, ciudad: "Madrid")
+puts create_user(name: "Ana", age: 30)
+puts create_user(name: "Luis", age: 25, city: "Madrid")
 ```
 
 #### Número Variable de Parámetros (splat operator)
 ```ruby
-def sumar_todos(*numeros)
-  numeros.sum
+def add_all(*numbers)
+  numbers.sum
 end
 
-puts sumar_todos(1, 2, 3)        # 6
-puts sumar_todos(1, 2, 3, 4, 5)  # 15
+puts add_all(1, 2, 3)        # 6
+puts add_all(1, 2, 3, 4, 5)  # 15
 
 # Con argumentos con nombre
-def procesar_datos(accion, **opciones)
-  puts "Acción: #{accion}"
-  opciones.each { |clave, valor| puts "#{clave}: #{valor}" }
+def process_data(action, **options)
+  puts "Acción: #{action}"
+  options.each { |key, value| puts "#{key}: #{value}" }
 end
 
-procesar_datos("guardar", formato: "json", compresion: true)
+process_data("guardar", formato: "json", compresion: true)
 ```
 
 ### 5. Scope (Alcance) de Variables
 
 #### Variables Locales
 ```ruby
-def metodo_ejemplo
-  variable_local = "Solo existe aquí"
-  puts variable_local
+def example_method
+  local_variable = "Solo existe aquí"
+  puts local_variable
 end
 
-metodo_ejemplo
-# puts variable_local  # Error: variable no definida
+example_method
+# puts local_variable  # Error: variable no definida
 ```
 
 #### Variables de Instancia
 ```ruby
-@variable_instancia = "Disponible en toda la instancia"
+@instance_variable = "Disponible en toda la instancia"
 
-def mostrar_variable
-  puts @variable_instancia
+def show_variable
+  puts @instance_variable
 end
 
-mostrar_variable  # Output: Disponible en toda la instancia
+show_variable  # Output: Disponible en toda la instancia
 ```
 
 #### Variables Globales
 ```ruby
-$variable_global = "Disponible en todo el programa"
+$global_variable = "Disponible en todo el programa"
 
-def mostrar_global
-  puts $variable_global
+def show_global
+  puts $global_variable
 end
 
-mostrar_global  # Output: Disponible en todo el programa
+show_global  # Output: Disponible en todo el programa
 ```
 
 ### 6. Blocks (Bloques)
@@ -164,37 +164,37 @@ Los blocks son fragmentos de código que se pueden pasar a métodos:
 
 ```ruby
 # Block con each
-[1, 2, 3].each { |numero| puts numero * 2 }
+[1, 2, 3].each { |number| puts number * 2 }
 
 # Block multilinea
-[1, 2, 3].each do |numero|
-  cuadrado = numero ** 2
-  puts "#{numero} al cuadrado es #{cuadrado}"
+[1, 2, 3].each do |number|
+  square = number ** 2
+  puts "#{number} al cuadrado es #{square}"
 end
 
 # Métodos que reciben blocks
-def ejecutar_tres_veces
+def execute_three_times
   yield if block_given?
   yield if block_given?
   yield if block_given?
 end
 
-ejecutar_tres_veces { puts "¡Hola!" }
+execute_three_times { puts "¡Hola!" }
 ```
 
 #### Métodos que usan blocks
 ```ruby
-def procesar_numeros(numeros)
-  resultado = []
-  numeros.each do |numero|
-    resultado << yield(numero) if block_given?
+def process_numbers(numbers)
+  result = []
+  numbers.each do |number|
+    result << yield(number) if block_given?
   end
-  resultado
+  result
 end
 
-numeros = [1, 2, 3, 4, 5]
-cuadrados = procesar_numeros(numeros) { |n| n ** 2 }
-puts cuadrados  # [1, 4, 9, 16, 25]
+numbers = [1, 2, 3, 4, 5]
+squares = process_numbers(numbers) { |n| n ** 2 }
+puts squares  # [1, 4, 9, 16, 25]
 ```
 
 ### 7. Procs y Lambdas
@@ -202,63 +202,63 @@ puts cuadrados  # [1, 4, 9, 16, 25]
 #### Procs
 ```ruby
 # Crear un proc
-mi_proc = Proc.new { |x| x * 2 }
+my_proc = Proc.new { |x| x * 2 }
 
 # Usar el proc
-puts mi_proc.call(5)  # 10
+puts my_proc.call(5)  # 10
 
 # Pasar proc a un método
-numeros = [1, 2, 3, 4, 5]
-resultado = numeros.map(&mi_proc)
-puts resultado  # [2, 4, 6, 8, 10]
+numbers = [1, 2, 3, 4, 5]
+result = numbers.map(&my_proc)
+puts result  # [2, 4, 6, 8, 10]
 ```
 
 #### Lambdas
 ```ruby
 # Crear un lambda
-mi_lambda = lambda { |x| x * 3 }
+my_lambda = lambda { |x| x * 3 }
 # o usando la sintaxis corta
-mi_lambda = ->(x) { x * 3 }
+my_lambda = ->(x) { x * 3 }
 
-puts mi_lambda.call(4)  # 12
+puts my_lambda.call(4)  # 12
 
 # Los lambdas son más estrictos con argumentos
-sumar = ->(a, b) { a + b }
-puts sumar.call(2, 3)  # 5
+add = ->(a, b) { a + b }
+puts add.call(2, 3)  # 5
 ```
 
 #### Diferencias entre Procs y Lambdas
 ```ruby
 # Lambdas verifican el número de argumentos
-mi_lambda = ->(x, y) { x + y }
-# mi_lambda.call(1)  # Error: argumentos incorrectos
+my_lambda = ->(x, y) { x + y }
+# my_lambda.call(1)  # Error: argumentos incorrectos
 
 # Procs son más flexibles
-mi_proc = Proc.new { |x, y| (x || 0) + (y || 0) }
-puts mi_proc.call(1)  # 1 (y es nil, se convierte a 0)
+my_proc = Proc.new { |x, y| (x || 0) + (y || 0) }
+puts my_proc.call(1)  # 1 (y es nil, se convierte a 0)
 ```
 
 ### 8. Métodos Útiles de Ruby
 
 #### Métodos de Enumerable
 ```ruby
-numeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 
 # select - filtrar elementos
-pares = numeros.select { |n| n.even? }
-puts pares  # [2, 4, 6, 8, 10]
+even_numbers = numbers.select { |n| n.even? }
+puts even_numbers  # [2, 4, 6, 8, 10]
 
 # map - transformar elementos
-cuadrados = numeros.map { |n| n ** 2 }
-puts cuadrados  # [1, 4, 9, 16, 25, 36, 49, 64, 81, 100]
+squares = numbers.map { |n| n ** 2 }
+puts squares  # [1, 4, 9, 16, 25, 36, 49, 64, 81, 100]
 
 # reduce - combinar elementos
-suma = numeros.reduce(0) { |acumulado, n| acumulado + n }
-puts suma  # 55
+sum = numbers.reduce(0) { |accumulated, n| accumulated + n }
+puts sum  # 55
 
 # find - encontrar primer elemento que cumple condición
-primer_mayor_5 = numeros.find { |n| n > 5 }
-puts primer_mayor_5  # 6
+first_greater_than_5 = numbers.find { |n| n > 5 }
+puts first_greater_than_5  # 6
 ```
 
 ### 9. Métodos Predicate (Predicado)
@@ -266,18 +266,18 @@ puts primer_mayor_5  # 6
 Por convención, los métodos que devuelven true/false terminan en `?`:
 
 ```ruby
-def positivo?(numero)
-  numero > 0
+def positive?(number)
+  number > 0
 end
 
-def vacio?(array)
+def empty?(array)
   array.empty?
 end
 
-puts positivo?(5)     # true
-puts positivo?(-3)    # false
-puts vacio?([])       # true
-puts vacio?([1, 2])   # false
+puts positive?(5)     # true
+puts positive?(-3)    # false
+puts empty?([])       # true
+puts empty?([1, 2])   # false
 ```
 
 ### 10. Métodos de Bang (!)
@@ -285,23 +285,23 @@ puts vacio?([1, 2])   # false
 Los métodos que terminan en `!` suelen modificar el objeto original:
 
 ```ruby
-def mayusculas!(texto)
-  texto.upcase!
+def uppercase!(text)
+  text.upcase!
 end
 
-nombre = "juan"
-mayusculas!(nombre)
-puts nombre  # "JUAN" (modificado)
+name = "juan"
+uppercase!(name)
+puts name  # "JUAN" (modificado)
 
 # Comparar con versión sin !
-def mayusculas(texto)
-  texto.upcase
+def uppercase(text)
+  text.upcase
 end
 
-nombre2 = "ana"
-resultado = mayusculas(nombre2)
-puts nombre2    # "ana" (sin cambios)
-puts resultado  # "ANA" (nuevo string)
+name2 = "ana"
+result = uppercase(name2)
+puts name2    # "ana" (sin cambios)
+puts result  # "ANA" (nuevo string)
 ```
 
 ## Ejercicios Prácticos

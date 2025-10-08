@@ -7,7 +7,7 @@ level: "Principiante"
 progress: 12
 next_module:
   title: "Módulo 3-4: Estructuras de Control"
-  url: "/ruby_course/curso-ruby-rails/modulo-03-04-estructuras-control/"
+  url: "/curso-ruby-rails/modulo-03-04-estructuras-control/"
 ---
 
 # 📖 Módulo 1-2: Fundamentos de Programación
@@ -42,77 +42,77 @@ Las variables son contenedores que almacenan información que podemos usar más 
 
 ```ruby
 # Declaración de variables
-nombre = "Juan"
-edad = 25
-activo = true
+name = "Juan"
+age = 25
+active = true
 ```
 
 #### Convenciones de Nomenclatura
-- Usar snake_case para variables: `mi_variable`
-- Los nombres deben ser descriptivos: `precio_producto` en lugar de `p`
-- No usar números al inicio: `edad1` ✓, `1edad` ✗
+- Usar snake_case para variables: `my_variable`
+- Los nombres deben ser descriptivos: `product_price` en lugar de `p`
+- No usar números al inicio: `age1` ✓, `1age` ✗
 
 ### 4. Tipos de Datos Básicos
 
 #### String (Cadenas de texto)
 ```ruby
-nombre = "María"
-apellido = 'García'
-mensaje = "Hola, #{nombre}!"  # Interpolación
+name = "María"
+last_name = 'García'
+message = "Hola, #{name}!"  # Interpolación
 ```
 
 #### Integer (Números enteros)
 ```ruby
-edad = 30
-cantidad = -5
-puntos = 1000
+age = 30
+quantity = -5
+points = 1000
 ```
 
 #### Float (Números decimales)
 ```ruby
-precio = 19.99
-temperatura = -2.5
+price = 19.99
+temperature = -2.5
 pi = 3.14159
 ```
 
 #### Boolean (Verdadero/Falso)
 ```ruby
-activo = true
-terminado = false
+active = true
+finished = false
 ```
 
 #### Nil (Valor nulo)
 ```ruby
-valor_vacio = nil
+empty_value = nil
 ```
 
 ### 5. Operadores
 
 #### Operadores Aritméticos
 ```ruby
-suma = 5 + 3        # 8
-resta = 10 - 4      # 6
-multiplicacion = 6 * 7  # 42
-division = 15 / 3   # 5
-modulo = 17 % 5     # 2 (resto de la división)
-potencia = 2 ** 3   # 8
+sum = 5 + 3             # 8
+subtraction = 10 - 4    # 6
+multiplication = 6 * 7  # 42
+division = 15 / 3       # 5
+modulo = 17 % 5         # 2 (resto de la división)
+power = 2 ** 3          # 8
 ```
 
 #### Operadores de Comparación
 ```ruby
-igualdad = 5 == 5      # true
-desigualdad = 5 != 3   # true
-mayor_que = 10 > 5     # true
-menor_que = 3 < 8      # true
-mayor_igual = 5 >= 5   # true
-menor_igual = 4 <= 6   # true
+equality = 5 == 5          # true
+inequality = 5 != 3        # true
+greater_than = 10 > 5      # true
+less_than = 3 < 8          # true
+greater_equal = 5 >= 5     # true
+less_equal = 4 <= 6        # true
 ```
 
 #### Operadores Lógicos
 ```ruby
-y_logico = true && false   # false
-o_logico = true || false   # true
-negacion = !true           # false
+logical_and = true && false   # false
+logical_or = true || false    # true
+negation = !true              # false
 ```
 
 ### 6. Comentarios
@@ -125,7 +125,7 @@ Esto es un comentario
 de múltiples líneas
 =end
 
-edad = 25  # Comentario al final de la línea
+age = 25  # Comentario al final de la línea
 ```
 
 ## Ejercicios Prácticos

@@ -205,15 +205,15 @@ puts "\n--- Ejercicio 8: Métodos de Enumerable ---"
 
 # Array de ejemplo
 products = [
-  {name: "Laptop", price: 999.99, category: "tecnologia"},
-  {name: "Camiseta", price: 19.99, category: "ropa"},
-  {name: "Smartphone", price: 599.99, category: "tecnologia"},
-  {name: "Pantalones", price: 49.99, category: "ropa"},
-  {name: "Auriculares", price: 149.99, category: "tecnologia"}
+  {name: "Laptop", price: 999.99, category: "technology"},
+  {name: "Camiseta", price: 19.99, category: "clothing"},
+  {name: "Smartphone", price: 599.99, category: "technology"},
+  {name: "Pantalones", price: 49.99, category: "clothing"},
+  {name: "Auriculares", price: 149.99, category: "technology"}
 ]
 
 # TODO: Filtrar productos por categoría
-tech_products = products.select { |p| p[:category] == "tecnologia" }
+tech_products = products.select { |p| p[:category] == "technology" }
 
 # TODO: Obtener solo los nombres
 product_names = products.map { |p| p[:name] }
@@ -244,18 +244,18 @@ puts "\n--- Ejercicio 9: Calculadora Avanzada ---"
 # TODO: Define métodos para una calculadora completa
 def calculate(operation, a, b = nil)
   case operation
-  when :suma, :sumar, "+"
+  when :addition, :add, "+"
     a + b
-  when :resta, :restar, "-"
+  when :subtraction, :subtract, "-"
     a - b
-  when :multiplicacion, :multiplicar, "*"
+  when :multiplication, :multiply, "*"
     a * b
-  when :division, :dividir, "/"
+  when :division, :divide, "/"
     return "Error: División por cero" if b == 0
     a.to_f / b
-  when :potencia, "**"
+  when :power, "**"
     a ** b
-  when :raiz
+  when :square_root
     Math.sqrt(a)
   when :factorial
     return "Error: Factorial de número negativo" if a < 0
@@ -266,12 +266,12 @@ def calculate(operation, a, b = nil)
 end
 
 # Pruebas de la calculadora
-puts "Suma 10 + 5: #{calculate(:suma, 10, 5)}"
-puts "Resta 10 - 3: #{calculate(:resta, 10, 3)}"
-puts "Multiplicación 4 * 6: #{calculate(:multiplicacion, 4, 6)}"
+puts "Suma 10 + 5: #{calculate(:addition, 10, 5)}"
+puts "Resta 10 - 3: #{calculate(:subtraction, 10, 3)}"
+puts "Multiplicación 4 * 6: #{calculate(:multiplication, 4, 6)}"
 puts "División 15 / 3: #{calculate(:division, 15, 3)}"
-puts "Potencia 2^8: #{calculate(:potencia, 2, 8)}"
-puts "Raíz cuadrada de 16: #{calculate(:raiz, 16)}"
+puts "Potencia 2^8: #{calculate(:power, 2, 8)}"
+puts "Raíz cuadrada de 16: #{calculate(:square_root, 16)}"
 puts "Factorial de 5: #{calculate(:factorial, 5)}"
 
 # ==========================================
@@ -289,15 +289,15 @@ def validate_data(data, **validations)
     
     rules.each do |rule, parameter|
       case rule
-      when :requerido
+      when :required
         errors << "#{field} es requerido" if value.nil? || value.to_s.strip.empty?
-      when :longitud_minima
+      when :min_length
         errors << "#{field} debe tener al menos #{parameter} caracteres" if value.to_s.length < parameter
-      when :longitud_maxima
+      when :max_length
         errors << "#{field} debe tener máximo #{parameter} caracteres" if value.to_s.length > parameter
-      when :tipo
+      when :type
         errors << "#{field} debe ser #{parameter}" unless value.is_a?(parameter)
-      when :rango
+      when :range
         errors << "#{field} debe estar entre #{parameter.first} y #{parameter.last}" unless parameter.cover?(value)
       end
     end

@@ -177,7 +177,7 @@ Especialízate en el soporte y mantenimiento de aplicaciones Rails
 5. **Practica regularmente** con los ejercicios
 
 <div style="text-align: center; margin: 2rem 0;">
-  <a href="/ruby_course/curso-ruby-rails/modulo-01-02-fundamentos/" class="btn btn-primary btn-lg">
+  <a href="/curso-ruby-rails/modulo-01-02-fundamentos/" class="btn btn-primary btn-lg">
     🚀 Comenzar el Curso
   </a>
 </div>
