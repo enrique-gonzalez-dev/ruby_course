@@ -21,6 +21,21 @@ header_pages:
 markdown: kramdown
 highlighter: rouge
 
+# Incluir archivos específicos
+include:
+  - curso-ruby-rails/
+
+# Configurar defaults para páginas de módulos
+defaults:
+  - scope:
+      path: "curso-ruby-rails/*/index.md"
+    values:
+      layout: "modulo"
+  - scope:
+      path: "*.md"
+    values:
+      layout: "default"
+
 # Configuración adicional
 timezone: Europe/Madrid
 lang: es
