@@ -1,0 +1,59 @@
+# Configuración del sitio Jekyll para GitHub Pages
+title: "Curso Completo de Ruby on Rails"
+description: "Curso profesional de Ruby on Rails para soporte de aplicaciones - 8 módulos, 16 semanas"
+author: "Enrique González"
+email: "enrique@example.com"
+
+# Configuración de GitHub Pages
+remote_theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Configuración del sitio
+baseurl: "/ror-course"
+url: "https://enriquegonzalez.github.io"
+
+# Configuración de navegación
+header_pages:
+  - index.md
+  - modulos.md
+  - recursos.md
+
+# Configuración de Markdown
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+# Configuración de colecciones
+collections:
+  modulos:
+    output: true
+    permalink: /:collection/:name/
+
+# Configuración de defaults
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+      type: "modulos"
+    values:
+      layout: "modulo"
+
+# Configuración adicional
+timezone: Europe/Madrid
+lang: es
+
+# Social links
+github_username: enriquegonzalez
+linkedin_username: enrique-gonzalez
+
+# Configuración de tema
+show_excerpts: true

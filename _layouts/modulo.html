@@ -1,0 +1,91 @@
+---
+layout: default
+---
+
+<article class="post">
+
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title | escape }}</h1>
+  </header>
+
+  <div class="post-content">
+    {{ content }}
+  </div>
+
+  <footer class="post-footer">
+    <div class="navigation-links">
+      {% if page.previous_module %}
+        <a href="{{ page.previous_module.url }}" class="btn btn-outline-secondary">
+          ← {{ page.previous_module.title }}
+        </a>
+      {% endif %}
+      
+      {% if page.next_module %}
+        <a href="{{ page.next_module.url }}" class="btn btn-primary">
+          {{ page.next_module.title }} →
+        </a>
+      {% endif %}
+    </div>
+    
+    <div class="module-progress">
+      <p><strong>Progreso del Curso:</strong></p>
+      <div class="progress-bar">
+        <div class="progress-fill" style="width: {{ page.progress | default: 0 }}%"></div>
+      </div>
+      <small>{{ page.progress | default: 0 }}% completado</small>
+    </div>
+  </footer>
+
+</article>
+
+<style>
+.navigation-links {
+  display: flex;
+  justify-content: space-between;
+  margin: 2rem 0;
+}
+
+.navigation-links .btn {
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  border-radius: 4px;
+  border: 1px solid #007bff;
+}
+
+.btn-primary {
+  background: #007bff;
+  color: white;
+}
+
+.btn-outline-secondary {
+  background: transparent;
+  color: #6c757d;
+  border-color: #6c757d;
+}
+
+.btn:hover {
+  text-decoration: none;
+  opacity: 0.8;
+}
+
+.module-progress {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #e1e4e8;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background: #e1e4e8;
+  border-radius: 5px;
+  overflow: hidden;
+  margin: 0.5rem 0;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #28a745, #20c997);
+  transition: width 0.3s ease;
+}
+</style>
