@@ -20,10 +20,10 @@ puts "\n--- Ejercicio 1: Variables y Tipos de Datos ---"
 # - Una variable llamada 'city' con el nombre de tu ciudad
 
 # Escribe tu código aquí:
-my_name = "Student"       # Cambia esto por tu nombre
-my_age = 25               # Cambia esto por tu edad
+my_name = "Romina"       # Cambia esto por tu nombre
+my_age = 16               # Cambia esto por tu edad
 is_student = true
-city = "Madrid"           # Cambia esto por tu ciudad
+city = "Pachuca"           # Cambia esto por tu ciudad
 
 # Verificación:
 puts "Mi nombre es: #{my_name}"
@@ -47,7 +47,7 @@ puts "\n--- Ejercicio 2: Operadores Aritméticos ---"
 sum_result = 15 + 27
 multiplication_result = 8 * 9
 division_result = 100 / 4
-remainder_result = 17 % 5
+remainder_result = 17 % 5 
 
 puts "15 + 27 = #{sum_result}"
 puts "8 * 9 = #{multiplication_result}"
