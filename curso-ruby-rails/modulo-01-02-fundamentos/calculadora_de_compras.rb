@@ -5,14 +5,14 @@
 
 puts "CALCULADORA DE COMPRAS PARA CONOCER EL PORCENTAJE DE DESCUENTO DE UN PRODUCTO"
 
-price = 345
+price = 1159
 discount_greather = 10.0
 discount_less = 5.0
 
 if price >= 1000
-    price = price - (price * (discount_greather / 100)) 
-    puts "El descuento final de tu producto con valor de $345 es: $ #{price} ya que tiene un descuento de % #{discount_greather}"
+    final_price = price - (price * (discount_greather / 100)) 
+    puts "El descuento final de tu producto con valor de $#{price} es: $ #{final_price} ya que tiene un descuento de % #{discount_greather}"
 elsif price < 1000
-    price = price - (price * (discount_less / 100) )
-    puts "El descuento final de tu producto con valor de $345 es: $ #{price} ya que tiene un descuento de % #{discount_less}"
+    final_price = price - (price * (discount_less / 100) )
+    puts "El descuento final de tu producto con valor de $ #{price} es: $ #{final_price} ya que tiene un descuento de % #{discount_less}"
 end

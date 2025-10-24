@@ -16,7 +16,7 @@ my_age = 16
 is_student = true
 city = "Pachuca"
 
-puts "Mi nombre es #{my_name} tengo #{my_age} años, ¿soy etudiante? #{is_student} y vivo en #{city}"
+puts "Mi nombre es #{my_name} tengo #{my_age} años, #{is_student ? "soy estudiante" : "no soy estudiante"} y vivo en #{city}"
 
 # ==========================================
 # EJERCICIO 2: Operadores Aritméticos
@@ -31,15 +31,19 @@ puts "\n--- Ejercicio 2: Operadores Aritméticos ---"
 # - El resto de 17 dividido entre 5
 
 # Escribe tu código aquí:
-sum_result_1 = 15 + 27
-mult_result_1 = 8 * 9
-div_result_1 = 100.0 / 4.0
-modul_result_1 = 17 % 5
+sum_1 = 15
+sum_2 = 27
+mult_1 = 8
+mult_2 = 9
+div_1 = 100.0
+div_2 = 4.0
+modul_1 = 17
+modul_2 = 5
 
-puts "El resultado de la suma 15 + 27 es: #{sum_result_1}"
-puts "El resultado de la multiplicacion 8 * 9 es: #{mult_result_1}"
-puts "El resultado de la division 100 / 9 es: #{div_result_1}"
-puts "El resultado del modulo 17 % 5 es: #{modul_result_1}"
+puts "El resultado de la suma #{sum_1} + #{sum_2} es: #{sum_1 + sum_2}"
+puts "El resultado de la multiplicacion #{mult_1} * #{mult_2} es: #{mult_1 * mult_2}"
+puts "El resultado de la division #{div_1} / #{div_2} es: #{div_1 / div_2}"
+puts "El resultado del modulo #{modul_1} % #{modul_2} es: #{modul_1 % modul_2}"
 
 # ==========================================
 # EJERCICIO 3: Operadores de Comparación
@@ -54,15 +58,19 @@ puts "\n--- Ejercicio 3: Operadores de Comparación ---"
 # - ¿Es 15 menor o igual que 20?
 
 # Escribe tu código aquí:
-greather_than = 10 > 5
-equal_than = 7 == 7
-different_than = 3 != 3
-less_or_equal_than = 15 <= 20
+greather_1 = 10
+greather_2 = 5
+equal_1 = 7
+equal_2 = 7
+different_1 = 3
+different_2 = 3
+less_or_equal_1 = 15
+less_or_equal_2 = 20
 
-puts "¿10 es mayor que 5? #{greather_than}"
-puts "¿7 es igual a 7? #{equal_than}"
-puts "¿3 es diferente de 3? #{different_than}"
-puts "¿15 es menor o igual a 20? #{less_or_equal_than}"
+puts "¿#{greather_1} es mayor que #{greather_2}? #{greather_1 > greather_2}"
+puts "¿#{equal_1} es igual a #{equal_2} #{equal_1 == equal_2}"
+puts "¿#{different_1} es diferente de #{different_2}? #{different_1 != different_2}"
+puts "¿#{less_or_equal_1} es menor o igual a #{less_or_equal_2}? #{less_or_equal_1 <= less_or_equal_2}"
 
 
 # ==========================================
