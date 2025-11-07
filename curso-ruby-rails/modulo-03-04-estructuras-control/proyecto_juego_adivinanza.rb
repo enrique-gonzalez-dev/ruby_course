@@ -190,49 +190,49 @@ if attempts_history.length > 1
   puts "• Rango de números probados: #{attempts_history.min} - #{attempts_history.max} (#{attempts_range} números)"
 end
 
-# ==========================================
-# BONUS: SIMULADOR DE ESTRATEGIAS
-# ==========================================
+# # ==========================================
+# # BONUS: SIMULADOR DE ESTRATEGIAS
+# # ==========================================
 
-puts "\n🤖 BONUS: SIMULADOR DE ESTRATEGIAS"
-puts "-" * 40
+# puts "\n🤖 BONUS: SIMULADOR DE ESTRATEGIAS"
+# puts "-" * 40
 
-# Simular estrategia de búsqueda binaria
-puts "¿Cómo funcionaría la búsqueda binaria?"
+# # Simular estrategia de búsqueda binaria
+# puts "¿Cómo funcionaría la búsqueda binaria?"
 
-binary_min = 1
-binary_max = 100
-binary_attempts = 0
+# binary_min = 1x
+# binary_max = 100
+# binary_attempts = 0
 
-while binary_min <= binary_max
-  binary_attempts += 1
-  middle = (binary_min + binary_max) / 2
+# while binary_min <= binary_max
+#   binary_attempts += 1
+#   middle = (binary_min + binary_max) / 2
   
-  puts "Intento #{binary_attempts}: Probar #{middle}"
+#   puts "Intento #{binary_attempts}: Probar #{middle}"
   
-  if middle == secret_number
-    puts "  ✅ ¡Encontrado!"
-    break
-  elsif middle < secret_number
-    puts "  ⬆️ Muy bajo, buscar en #{middle + 1}-#{binary_max}"
-    binary_min = middle + 1
-  else
-    puts "  ⬇️ Muy alto, buscar en #{binary_min}-#{middle - 1}"
-    binary_max = middle - 1
-  end
-end
+#   if middle == secret_number
+#     puts "  ✅ ¡Encontrado!"
+#     break
+#   elsif middle < secret_number
+#     puts "  ⬆️ Muy bajo, buscar en #{middle + 1}-#{binary_max}"
+#     binary_min = middle + 1
+#   else
+#     puts "  ⬇️ Muy alto, buscar en #{binary_min}-#{middle - 1}"
+#     binary_max = middle - 1
+#   end
+# end
 
-puts "\n🧠 La búsqueda binaria lo habría encontrado en #{binary_attempts} intentos"
+# puts "\n🧠 La búsqueda binaria lo habría encontrado en #{binary_attempts} intentos"
 
-# Comparar estrategias
-if game_finished
-  if attempts_made <= binary_attempts
-    puts "🏆 ¡Tu estrategia fue igual o mejor que la búsqueda binaria!"
-  else
-    difference = attempts_made - binary_attempts
-    puts "🤔 La búsqueda binaria habría sido #{difference} intentos más eficiente"
-  end
-end
+# # Comparar estrategias
+# if game_finished
+#   if attempts_made <= binary_attempts
+#     puts "🏆 ¡Tu estrategia fue igual o mejor que la búsqueda binaria!"
+#   else
+#     difference = attempts_made - binary_attempts
+#     puts "🤔 La búsqueda binaria habría sido #{difference} intentos más eficiente"
+#   end
+# end
 
 # ==========================================
 # EJERCICIOS ADICIONALES
